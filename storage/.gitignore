@@ -1,5 +1,7 @@
 *.out
 coherence
+coherence-os
+coherence-stdio
 data
 r-exitbyte
 [rw]-syncbyte
