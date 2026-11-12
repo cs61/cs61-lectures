@@ -1,5 +1,5 @@
 BASEPROGRAMS = $(sort $(patsubst %.cc,%,$(wildcard [rw]-*.cc))) \
-	coherence-stdio coherence-os fork1 fork2 forkmix
+	coherence-stdio coherence-os fork1 fork2 forkmix cache
 PROGRAMS = $(BASEPROGRAMS)
 all: $(PROGRAMS) $(DATAFILE)
 
