@@ -3,6 +3,7 @@ makezombies
 pipesizer
 filtermultiples
 primesieve
+spinlock-fairness
 threadex[1-9]
 threadjoin
 threadref
