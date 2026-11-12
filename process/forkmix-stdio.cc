@@ -1,16 +1,8 @@
 #include <cstdio>
-#include <cstring>
 #include <cassert>
 #include <unistd.h>
 
-int main(int argc, char* argv[]) {
-    FILE* f = stdout;
-
-    if (argc > 1) {
-        f = fopen(argv[1], "w");
-        assert(f);
-    }
-
+int main() {
     // fork one child
     pid_t p1 = fork();
     assert(p1 >= 0);
@@ -22,8 +14,8 @@ int main(int argc, char* argv[]) {
         identity = "mama\n";
     }
 
-    // print process’s identity 1,000,000 times
+    // print process’s identity 1,000,000 times, using stdio
     for (int i = 0; i != 1000000; ++i) {
-        fputs(identity, f);
+        fputs(identity, stdout);
     }
 }

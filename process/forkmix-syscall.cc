@@ -1,16 +1,7 @@
-#include <cstdio>
-#include <cstring>
 #include <cassert>
-#include "unistd.h"
+#include <unistd.h>
 
-int main(int argc, char* argv[]) {
-    FILE* f = stdout;
-
-    if (argc > 1) {
-        f = fopen(argv[1], "w");
-        assert(f);
-    }
-
+int main() {
     // fork one child
     pid_t p1 = fork();
     assert(p1 >= 0);
@@ -24,7 +15,7 @@ int main(int argc, char* argv[]) {
 
     // print process’s identity 1,000,000 times, using system calls
     for (int i = 0; i != 1000000; ++i) {
-        ssize_t nw = write(fileno(f), identity, 5);
+        ssize_t nw = write(STDOUT_FILENO, identity, 5);
         assert(nw == 5);
     }
 }

@@ -1,5 +1,6 @@
-PROGRAMS = forkmix forkmix-syscall forkorder manyfork minishell \
-	myecho execmyecho spawnmyecho \
+PROGRAMS = fork1 fork2 fork3 forkmix-stdio forkmix-syscall forkmix-reopen forkorder manyfork minishell \
+	myecho execmyecho forkmyecho spawnmyecho \
+	primesieve filtermultiples \
 	makezombies pipesizer selfpipe childpipe waitdemo
 RACERPROGRAMS = racer-poll racer-block racer-blockvar racer-selfpipe \
 	racer-alarm racer-selectpipe racer-waitblockwait
