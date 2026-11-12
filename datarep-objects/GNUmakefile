@@ -1,5 +1,4 @@
-PROGRAMS = $(patsubst %.cc,%,$(wildcard test*.cc)) \
-	badlifetime outofheap outofstack
+PROGRAMS = hello print-local badlifetime outofheap outofstack segments
 all: $(PROGRAMS)
 
 include ../common/rules.mk
